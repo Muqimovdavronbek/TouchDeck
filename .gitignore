@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+*$py.class
+build/
+dist/
+native/touchdeck-inputd
+.pytest_cache/
+.venv/
+*.egg-info/
+.DS_Store

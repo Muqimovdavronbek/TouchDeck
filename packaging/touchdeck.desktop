@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Name=TouchDeck
+GenericName=Touchpad Control Panel
+Comment=Turn your laptop's touchpad into a customizable control panel on Linux
+Exec=touchdeck
+Icon=touchdeck
+Terminal=false
+Categories=Utility;Settings;DesktopSettings;
+Keywords=touchpad;trackpad;volume;brightness;control;panel;hud;
+StartupNotify=true
+StartupWMClass=touchdeck

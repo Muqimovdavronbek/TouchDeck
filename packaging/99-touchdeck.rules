@@ -1,0 +1,4 @@
+# TouchDeck udev rules — instant non-root access for active console user (uaccess) + input/video groups
+SUBSYSTEM=="input", KERNEL=="event*", TAG+="uaccess"
+KERNEL=="uinput", MODE="0660", GROUP="input", TAG+="uaccess", OPTIONS+="static_node=uinput"
+ACTION=="add|change", SUBSYSTEM=="backlight", TAG+="uaccess", RUN+="/bin/chgrp video /sys/class/backlight/%k/brightness", RUN+="/bin/chmod g+w /sys/class/backlight/%k/brightness"

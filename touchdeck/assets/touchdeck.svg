@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1E1B2E"/>
+      <stop offset="100%" stop-color="#110E1C"/>
+    </linearGradient>
+    <linearGradient id="ribbon" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FF7A18"/>
+      <stop offset="50%" stop-color="#FF3D77"/>
+      <stop offset="100%" stop-color="#7B61FF"/>
+    </linearGradient>
+    <linearGradient id="ring" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#5EC8FF"/>
+      <stop offset="100%" stop-color="#8B5CF6"/>
+    </linearGradient>
+  </defs>
+  <rect x="12" y="12" width="232" height="232" rx="56" fill="url(#bg)" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="4"/>
+  <!-- Touchpad base outline -->
+  <rect x="44" y="54" width="168" height="148" rx="28" fill="#FFFFFF" fill-opacity="0.06" stroke="#FFFFFF" stroke-opacity="0.18" stroke-width="3"/>
+  <!-- Left orange brightness pill -->
+  <rect x="58" y="68" width="26" height="120" rx="13" fill="url(#ribbon)"/>
+  <!-- Right blue volume pill -->
+  <rect x="172" y="68" width="26" height="120" rx="13" fill="url(#ring)"/>
+  <!-- Center touch gesture wave -->
+  <path d="M 96 134 C 108 92, 138 92, 140 120 C 142 146, 114 148, 118 126 C 122 104, 152 102, 160 126" fill="none" stroke="url(#ribbon)" stroke-width="11" stroke-linecap="round"/>
+  <!-- Bottom scrub dot -->
+  <circle cx="128" cy="174" r="10" fill="#5EC8FF"/>
+</svg>
